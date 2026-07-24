@@ -1,0 +1,32 @@
+{
+  "name": "arrecheneto-plugins",
+  "owner": {
+    "name": "Helio Arreche"
+  },
+  "metadata": {
+    "description": "Plugins de IA para negócios do Helio Arreche",
+    "version": "2.1.0",
+    "autoUpdate": true
+  },
+  "plugins": [
+    {
+      "name": "prospector-de-sites",
+      "source": "./prospector-de-sites",
+      "description": "Prospecção semi-automática com CRM local: encontra negócios bem avaliados com sites ruins no Google Maps, redesenha as páginas com estética premium (editor visual + comparador antes/depois), publica no GitHub sozinho (um repositório por cliente, conexão manual com o Cloudflare Pages), envia proposta anti-spam com página-capa personalizada via Gmail, faz follow-up, lê as respostas e gera contrato em Word travado — tudo administrado num dashboard local com kanban e financeiro. Comece pelo /setup.",
+      "author": {
+        "name": "Helio Arreche"
+      },
+      "keywords": [
+        "prospeccao",
+        "landing-page",
+        "redesign",
+        "github",
+        "cloudflare-pages",
+        "google-maps",
+        "gmail",
+        "crm",
+        "dashboard"
+      ]
+    }
+  ]
+}
